@@ -2,14 +2,14 @@
   "name": "Arsenal: Evolved",
   "minecraft": "1.21.11",
   "source_repo": "https://github.com/Snipernode/ARSENAL-EVOLVED",
-  "source_commit": "14f5dad7842a2555d343c14d91837b5b4cf9e133",
-  "updated": "2026-11-28",
+  "source_commit": "9dc4ac43d47ca780f00a7fa2b6d1ba0e41b257f7",
+  "updated": "2026-11-29",
   "artifacts": {
     "plugin": {
       "file": "ArsenalEvolved-0.1.0-SNAPSHOT.jar",
-      "size": 239505,
-      "sha1": "30df9924862d490bb30ef253e79bc727d34875ce",
-      "sha256": "b322de675461ba0ec538240b8fa327300aad950d4c80c3e7fa01d3a758d0080c",
+      "size": 239513,
+      "sha1": "ac04650719e4f904e905fada472f900835fd821d",
+      "sha256": "784f7b57e1838b9754295e19fed14bea6fed21117c66be41b06aaf98902f14ce",
       "version": "0.1.0-SNAPSHOT"
     },
     "resourcepack": {
