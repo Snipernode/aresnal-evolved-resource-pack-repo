@@ -27,8 +27,8 @@ Pierce direction fixes remain in place.
 | File | Purpose |
 | --- | --- |
 | `ArsenalEvolved-0.1.0-SNAPSHOT.jar` | Plugin jar; drop into the server `plugins/` folder. |
-| `Arsenal-Evolved-ResourcePack.zip` | Companion resource pack for Minecraft 1.21.11 (format 75). |
-| `Arsenal-Evolved-ResourcePack.zip.sha1` | Pack hash used by the plugin's pack delivery/hosting. |
+| `Headshot-Labs-ResourcePack.zip` | Headshot Labs companion resource pack for Minecraft 1.21.11 (format 75, carrying the Arsenal: Evolved weapon models). |
+| `Headshot-Labs-ResourcePack.zip.sha1` | Pack hash used by the plugin's pack delivery/hosting. |
 | `manifest.json` | Current version, file sizes and SHA-1/SHA-256 hashes. |
 | `update.sh` | Checks the manifest and downloads only files that changed. |
 
@@ -40,10 +40,10 @@ From the server directory:
 mkdir -p plugins/ArsenalEvolved/resourcepack
 curl -fsSLo plugins/ArsenalEvolved-0.1.0-SNAPSHOT.jar \
   https://raw.githubusercontent.com/Snipernode/aresnal-evolved-resource-pack-repo/main/ArsenalEvolved-0.1.0-SNAPSHOT.jar
-curl -fsSLo plugins/ArsenalEvolved/resourcepack/Arsenal-Evolved-ResourcePack.zip \
-  https://raw.githubusercontent.com/Snipernode/aresnal-evolved-resource-pack-repo/main/Arsenal-Evolved-ResourcePack.zip
-curl -fsSLo plugins/ArsenalEvolved/resourcepack/Arsenal-Evolved-ResourcePack.zip.sha1 \
-  https://raw.githubusercontent.com/Snipernode/aresnal-evolved-resource-pack-repo/main/Arsenal-Evolved-ResourcePack.zip.sha1
+curl -fsSLo plugins/ArsenalEvolved/resourcepack/Headshot-Labs-ResourcePack.zip \
+  https://raw.githubusercontent.com/Snipernode/aresnal-evolved-resource-pack-repo/main/Headshot-Labs-ResourcePack.zip
+curl -fsSLo plugins/ArsenalEvolved/resourcepack/Headshot-Labs-ResourcePack.zip.sha1 \
+  https://raw.githubusercontent.com/Snipernode/aresnal-evolved-resource-pack-repo/main/Headshot-Labs-ResourcePack.zip.sha1
 ```
 
 Then start the server once to generate `plugins/ArsenalEvolved/config.yml`.
