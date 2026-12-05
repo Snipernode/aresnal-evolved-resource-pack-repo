@@ -2,7 +2,7 @@
   "name": "Headshot Labs Resource Pack",
   "minecraft": "1.21.11",
   "source_repo": "https://github.com/Snipernode/ARSENAL-EVOLVED",
-  "source_commit": "9a4f93fc2ad27f0408fb18c9b506398dc45d8edc",
+  "source_commit": "f59d7983962bfa2fd9510e2f37a34c6a2cb8cf9e",
   "updated": "2026-12-04",
   "artifacts": {
     "plugin": {
