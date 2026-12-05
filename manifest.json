@@ -7,17 +7,17 @@
   "artifacts": {
     "plugin": {
       "file": "ArsenalEvolved-0.1.0-SNAPSHOT.jar",
-      "version": "0.1.0-SNAPSHOT",
       "size": 240617,
       "sha1": "f102dd21fe1bb6c284b477800160441118655324",
-      "sha256": "49e3fa2061b86b4fd14d03d987ae2cb5cc7c65d3712708daeb435df2dfe99725"
+      "sha256": "49e3fa2061b86b4fd14d03d987ae2cb5cc7c65d3712708daeb435df2dfe99725",
+      "version": "0.1.0-SNAPSHOT"
     },
     "resourcepack": {
       "file": "Headshot-Labs-ResourcePack.zip",
-      "version": "Headshot-Labs-1.0",
-      "size": 2809545,
-      "sha1": "3e1368879be5ce2fab3c3ce454e4759b2cfc217c",
-      "sha256": "754430be575c79ba566054014d66dd404524cf7a66053ad0ab0d40c34f9de887"
+      "size": 2809495,
+      "sha1": "3d82ba83426a8d0354661d2c53b655bf0ea0e16a",
+      "sha256": "ef37871c5fe14cd2395ce0a0138cced338181bde9b2f53a076ba22e71421003f",
+      "version": "Headshot-Labs-1.0"
     }
   }
 }
