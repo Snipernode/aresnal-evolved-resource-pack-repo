@@ -2,21 +2,21 @@
   "name": "Headshot Labs Resource Pack",
   "minecraft": "1.21.11",
   "source_repo": "https://github.com/Snipernode/ARSENAL-EVOLVED",
-  "source_commit": "ea3b48d76baeb97a69940456cd0abb0ba63c88a5",
+  "source_commit": "6d9b0214a6ce6a516377344c537a09641672faee",
   "updated": "2026-12-10",
   "artifacts": {
     "plugin": {
       "file": "ArsenalEvolved-0.1.0-SNAPSHOT.jar",
-      "size": 240617,
-      "sha1": "f102dd21fe1bb6c284b477800160441118655324",
-      "sha256": "49e3fa2061b86b4fd14d03d987ae2cb5cc7c65d3712708daeb435df2dfe99725",
+      "size": 240650,
+      "sha1": "936f158b18186a67ce7a0c82a6fcdab0e4866148",
+      "sha256": "55bdc1fcb81eae2c75f50b80c0b7c91b83040957b4f1ac7ea4cd4dd3109bb281",
       "version": "0.1.0-SNAPSHOT"
     },
     "resourcepack": {
       "file": "Headshot-Labs-ResourcePack.zip",
-      "size": 5411982,
-      "sha1": "b78202c5e60096258b8ddbe4f59a6aa925ea1833",
-      "sha256": "2ce413e3eead7e8678ea027e44f6f954a50cb77ca1fa1dadd7af6e53efa06506",
+      "size": 5432378,
+      "sha1": "3605efcd1886b30048ab2a406bf046b229652ce2",
+      "sha256": "c9c6e149a458f8ad3332bc4a0f1f013c2e1d42d824a6c3261510bbb37362e713",
       "version": "Headshot-Labs-1.0"
     }
   }
